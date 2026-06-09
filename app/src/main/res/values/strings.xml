@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">Music App2</string>
+    <string name="title_activity_add_to">AddToActivity</string>
+    <string name="title_activity_detailed_veiw">DetailedVeiw</string>
+    <string name="title_activity_main2">MainActivity2</string>
 </resources>
